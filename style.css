@@ -1,0 +1,116 @@
+
+        body{
+            background-color: palevioletred;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 120px;
+            margin: 0;
+
+        }
+        .container{
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            width: 350px;
+        }
+        h2{
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .input-container{
+            display: flex;
+            margin-bottom: 20px;
+        }
+        #input-task{
+            padding: 10px;
+            border: 2px solid lightblue;
+            border-radius: 5px 0 0 5px;
+            font-size: 16px;
+
+        }
+        #add-btn{
+            border-radius: 0 5px 5px 0;
+            font-size: 16px;
+            border:none;
+            background-color: cadetblue;
+            color:white;
+            padding: 10px 15px;
+            transition: background-color 0.3s;
+        }
+        #add-btn:hover{
+            background-color: darkolivegreen;
+        }
+
+
+        #tasks-list{
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+        #tasks-list li{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            margin-bottom: 8px;
+            background-color: #fff;
+            border-radius: 5px;
+            border-left: 2px solid cadetblue;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s;
+        }
+
+        .task-content {
+            display: flex;
+            align-items: center;
+
+        }
+
+        .task-text {
+            margin-left: 10px;
+            font-size: 16px;
+
+        }
+
+
+        #tasks-list li.completed {
+            background-color: #ffff;
+            border-left: 5px solid gray;
+        }
+        #tasks-list li.completed .task-text {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        .delete-btn{
+            background-color: tomato;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 3px;
+            font-size: 14px;
+            transition: background-color 0.3s;
+
+        }
+        .delete-btn:hover{
+            background-color: maroon;
+        }
+
+        #clear-btn{
+            width: 100%;
+            background-color: cadetblue;
+            border-radius: 5px;
+            font-size: 18px;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        #clear-btn:hover{
+            background-color: darkolivegreen;
+        }
